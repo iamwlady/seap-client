@@ -25,7 +25,7 @@ Pe lângă client mai sunt:
 Cu Composer (din repo-ul de GitHub):
 
 ```json
-"repositories": [{ "type": "vcs", "url": "https://github.com/<cont>/seap-client" }],
+"repositories": [{ "type": "vcs", "url": "https://github.com/iamwlady/seap-client" }],
 "require": { "lvw/seap-client": "dev-main" }
 ```
 
